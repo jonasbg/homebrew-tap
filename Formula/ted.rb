@@ -1,26 +1,26 @@
 class Ted < Formula
   desc "Native code editor"
   homepage "https://github.com/jonasbg/ted"
-  version "0.3.11"
+  version "0.3.12"
 
   on_macos do
     on_arm do
-      url "https://raw.githubusercontent.com/jonasbg/omarchy/main/clients/0.3.11/ted-Darwin-arm64.tar.gz"
-      sha256 "17c3c02d60b8d7622e288efc714ff69e86eeb666624f4cf6110e9d6108e93a5c"
+      url "https://raw.githubusercontent.com/jonasbg/omarchy/main/clients/0.3.12/ted-Darwin-arm64.tar.gz"
+      sha256 "aabcdb7c409c3bd68baa8eab3dd9bd27d98da59e84aaa319006d28c4359d0a89"
     end
   end
 
   on_macos do
     on_intel do
-      url "https://raw.githubusercontent.com/jonasbg/omarchy/main/clients/0.3.11/ted-Darwin-x86_64.tar.gz"
-      sha256 "a658989b4474a47ddc8cb6724887db0d519dfcbb20930c0591c4deeaf727b529"
+      url "https://raw.githubusercontent.com/jonasbg/omarchy/main/clients/0.3.12/ted-Darwin-x86_64.tar.gz"
+      sha256 "68c75ffd7d6c16b2ea943b6a4b0176554db8901f9b0c1de084ceecbcc10aea0c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://raw.githubusercontent.com/jonasbg/omarchy/main/clients/0.3.11/ted-Linux-x86_64.tar.gz"
-      sha256 "b02675a2085cc98476a27f5f1a36c0a6b8fad21955c480cc69ffc825d92e64e6"
+      url "https://raw.githubusercontent.com/jonasbg/omarchy/main/clients/0.3.12/ted-Linux-x86_64.tar.gz"
+      sha256 "320a7f34f71144fe044b8b1dfd4cdb016be4c7ef131506a768773df3912e4976"
     end
   end
 
